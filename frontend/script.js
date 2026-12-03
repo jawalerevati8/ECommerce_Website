@@ -1,4 +1,4 @@
-const API_URL = "/api";
+const API_URL = "https://ecommerce-backend-wie7.onrender.com"
 
 // Load Products from C++ Backend
 async function showProducts() {
