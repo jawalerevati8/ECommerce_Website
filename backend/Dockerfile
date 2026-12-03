@@ -2,9 +2,10 @@ FROM gcc:14
 
 WORKDIR /app
 
-COPY . .
+COPY backend/ ./backend/
+COPY frontend/ ./frontend/
 
-RUN g++ -std=c++17 main.cpp -o ecommerce -pthread
+RUN g++ -std=c++17 backend/main.cpp -o ecommerce -pthread
 
 EXPOSE 8080
 
