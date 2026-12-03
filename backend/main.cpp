@@ -2,6 +2,7 @@
 #include <vector>
 #include <map>
 #include <string>
+#include<cstdlib>
 #include<thread>
 
 #include "include/httplib.h"
@@ -238,7 +239,10 @@ int main()
     std::cout << " URL: http://localhost:8080" << endl;
     std::cout << "==================================" << endl;
 
-    if (!server.listen("127.0.0.1", 8080))
+    const char* port_env = std::getenv("PORT");
+    int port = port_env ? std::stoi(port_env) : 8080;
+
+    if (!server.listen("0.0.0.0", port))
     {
         cerr << "Server failed to start!" << endl;
         return 1;

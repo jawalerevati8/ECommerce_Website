@@ -1,0 +1,11 @@
+FROM gcc:14
+
+WORKDIR /app
+
+COPY . .
+
+RUN g++ -std=c++17 main.cpp -o ecommerce -pthread
+
+EXPOSE 8080
+
+CMD ["./ecommerce"]
