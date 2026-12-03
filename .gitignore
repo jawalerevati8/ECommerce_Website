@@ -1,0 +1,4 @@
+backend/ecommerce
+backend/ecommerce.exe
+*.o
+.git-backup-sha1/
