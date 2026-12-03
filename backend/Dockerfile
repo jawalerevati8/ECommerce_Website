@@ -2,8 +2,7 @@ FROM gcc:14
 
 WORKDIR /app
 
-COPY backend/ ./backend/
-COPY frontend/ ./frontend/
+COPY . .
 
 RUN g++ -std=c++17 backend/main.cpp -o ecommerce -pthread
 
