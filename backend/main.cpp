@@ -88,7 +88,7 @@ int main()
     httplib::Server server;
 
     // Frontend files
-    if (!server.set_mount_point("/", "../frontend"))
+    if (!server.set_mount_point("/", "frontend"))
     {
         cerr << "Frontend folder not found!" << endl;
         return 1;
